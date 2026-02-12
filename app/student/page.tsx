@@ -2,24 +2,19 @@
 
 import { useEffect } from "react";
 import { useRouter } from "next/navigation";
-
 export default function StudentDashboard() {
     const router = useRouter();
-
     useEffect(() => {
         const role = localStorage.getItem("role");
-
         if (role !== "STUDENT") {
             router.push("/");
         }
     }, []);
-
     const handleLogout = () => {
         localStorage.removeItem("token");
         localStorage.removeItem("role");
         router.push("/");
     };
-
     return (
         <div style={styles.container}>
             <div style={styles.sidebar}>
@@ -28,11 +23,8 @@ export default function StudentDashboard() {
                     <li>Quizzes</li>
                     <li>Study Materials</li>
                 </ul>
-                <button style={styles.logoutBtn} onClick={handleLogout}>
-                    Logout
-                </button>
+                <button style={styles.logoutBtn} onClick={handleLogout}>Logout</button>
             </div>
-
             <div style={styles.content}>
                 <h1>Welcome Student 🎓</h1>
                 <p>Select a section from the sidebar to continue learning.</p>
@@ -40,7 +32,6 @@ export default function StudentDashboard() {
         </div>
     );
 }
-
 const styles: any = {
     container: {
         display: "flex",

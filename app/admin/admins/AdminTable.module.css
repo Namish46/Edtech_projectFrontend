@@ -1,0 +1,64 @@
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+.addBtn {
+    background-color: #2563eb;
+    color: white;
+    padding: 25px 14px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+.addBtn:hover {
+    background-color: #1e40af;
+}
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+.table th {
+    background: #f3f4f6;
+    padding: 12px;
+    text-align: left;
+}
+.table td {
+    padding: 12px;
+    border-top: 1px solid #e5e7eb;
+}
+.deleteBtn {
+    background: #dc2626;
+    color: white;
+    border: none;
+    padding: 6px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.3);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.formCard {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    width: 320px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+.cancelBtn {
+    background: gray;
+    color: white;
+    border: none;
+    padding: 8px;
+    border-radius: 6px;
+}
