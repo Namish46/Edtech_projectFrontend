@@ -29,12 +29,28 @@ export default function AdminLayout({children,}: {
             <div className={styles.sidebar}>
                 <h2> CBSE Admin</h2>
                 <ul className={styles.menu}>
-                    <li className={pathname === "/admin" ? styles.active : ""} onClick={() => router.push("/admin")}>Dashboard</li>
-                    <li className={pathname === "/admin/admins" ? styles.active : ""} onClick={() => router.push("/admin/admins")}>Admin Management</li>
-                    <li>Student Onboarding</li>
+                    <li
+                        className={pathname === "/admin" ? styles.active : ""}
+                        onClick={() => router.push("/admin")}
+                    >
+                        Dashboard
+                    </li>
+                    <li
+                        className={pathname === "/admin/admins" ? styles.active : ""}
+                        onClick={() => router.push("/admin/admins")}
+                    >
+                        Admin Management
+                    </li>
+                    <li
+                        className={pathname === "/admin/students" ? styles.active : ""}
+                        onClick={() => router.push("/admin/students")}
+                    >
+                        Student Onboarding
+                    </li>
                     <li>Syllabus Management</li>
                     <li>Quiz Management</li>
                 </ul>
+
 
                 <button className={styles.logoutBtn} onClick={handleLogout}>Logout</button>
             </div>

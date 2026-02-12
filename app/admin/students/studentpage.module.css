@@ -1,0 +1,116 @@
+/* Wrap everything under .container to make selectors local */
+.container {
+    padding: 20px;
+    font-family: Arial, sans-serif;
+}
+
+/* Headers and paragraphs inside container */
+.container h1 {
+    margin-bottom: 5px;
+}
+
+.container p {
+    margin-bottom: 20px;
+    color: #555;
+}
+
+/* Wrapper for left + right sections */
+.container .wrapper {
+    display: flex;
+    gap: 20px;
+}
+
+/* Left form section */
+.container .left {
+    flex: 1;
+    background: #f9f9f9;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.container .form label {
+    display: block;
+    margin-top: 10px;
+    font-weight: 500;
+}
+
+.container .form input {
+    width: 100%;
+    padding: 8px 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.container .form small {
+    display: block;
+    margin-top: 5px;
+    font-size: 12px;
+    color: #777;
+}
+
+.container .form button {
+    margin-top: 15px;
+    padding: 10px 15px;
+    background-color: #1e90ff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.container .form button:hover {
+    background-color: #0077cc;
+}
+
+.container .error {
+    color: red;
+    margin-top: 5px;
+}
+
+.container .success {
+    color: green;
+    margin-top: 5px;
+}
+
+/* Right table section */
+.container .right {
+    flex: 2;
+}
+
+.container .search {
+    width: 100%;
+    padding: 8px 10px;
+    margin-bottom: 10px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+
+.container .table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.container .table th,
+.container .table td {
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+.container .table th {
+    background-color: #f0f0f0;
+}
+
+.container .deleteBtn {
+    padding: 5px 10px;
+    background-color: #ff4d4f;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.container .deleteBtn:hover {
+    background-color: #d9363e;
+}
