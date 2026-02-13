@@ -1,0 +1,48 @@
+.container {
+    padding: 20px;
+    font-family: sans-serif;
+}
+.search {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+.wrapper {
+    display: flex;
+    gap: 20px;
+}
+.left {
+    width: 25%;
+    border-right: 1px solid #ddd;
+    padding-right: 10px;
+}
+.right {
+    width: 75%;
+    padding-left: 10px;
+}
+.subjects {
+    list-style: none;
+    padding: 0;
+}
+.subjects li {
+    padding: 8px;
+    cursor: pointer;
+}
+.activeSubject {
+    background-color: #007bff;
+    color: white;
+    border-radius: 5px;
+}
+.table {
+    width: 100%;
+    border-collapse: collapse;
+}
+.table th, .table td {
+    border: 1px solid #ccc;
+    padding: 8px;
+}
+.table th {
+    background-color: #f5f5f5;
+}

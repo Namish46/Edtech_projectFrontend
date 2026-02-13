@@ -47,8 +47,20 @@ export default function AdminLayout({children,}: {
                     >
                         Student Onboarding
                     </li>
-                    <li>Syllabus Management</li>
-                    <li>Quiz Management</li>
+                    <li
+                        className={pathname === "/admin/syllabus" ? styles.active : ""}
+                        onClick={() => router.push("/admin/syllabus")}
+                    >
+                        Syllabus Management
+                    </li>
+
+                    <li
+                        className={pathname === "/admin/quiz" ? styles.active : ""}
+                        onClick={() => router.push("/admin/quizzes")}
+                    >
+                        Quiz Management
+                    </li>
+
                 </ul>
 
 
